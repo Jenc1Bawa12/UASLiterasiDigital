@@ -461,3 +461,19 @@ p { color: var(--muted); font-size: 13px; }
     }
 }
 
+
+/* FOTO SELANG-SELING KIRI DAN KANAN */
+.teacher-profile:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 600px) {
+    .teacher-profile,
+    .teacher-profile:nth-child(even) {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+
