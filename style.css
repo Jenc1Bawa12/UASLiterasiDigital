@@ -372,3 +372,92 @@ p { color: var(--muted); font-size: 13px; }
   }
 }
 
+
+/* PROFIL SINGKAT GURU */
+.teacher-profiles {
+    margin-top: 70px;
+}
+
+.profile-heading {
+    text-align: center;
+    color: var(--navy);
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.profile-subheading {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.7;
+}
+
+.teacher-profile {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 35px;
+    padding: 25px;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    transition: .3s ease;
+}
+
+.teacher-profile:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.teacher-profile img {
+    width: 190px;
+    height: 210px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.profile-info span {
+    color: #9b773e;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.profile-info h3 {
+    color: var(--navy);
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    margin: 8px 0 12px;
+}
+
+.profile-info p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+    .teacher-profile {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 18px;
+    }
+
+    .teacher-profile img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .profile-heading {
+        font-size: 23px;
+    }
+}
+
