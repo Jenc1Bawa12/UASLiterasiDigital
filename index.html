@@ -10,6 +10,76 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- 1. SDK EmailJS -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- Gaya khusus untuk Formulir PPDB -->
+  <style>
+    .ppdb-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .ppdb-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .ppdb-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .ppdb-group.full {
+      grid-column: 1 / -1;
+    }
+    .ppdb-group label {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #1e293b;
+    }
+    .ppdb-group input,
+    .ppdb-group select,
+    .ppdb-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      color: #0f172a;
+      background: #f8fafc;
+      transition: border-color 0.2s, background 0.2s;
+      box-sizing: border-box;
+    }
+    .ppdb-group input:focus,
+    .ppdb-group select:focus,
+    .ppdb-group textarea:focus {
+      outline: none;
+      border-color: #c59b27;
+      background: #ffffff;
+    }
+    .ppdb-submit-wrap {
+      margin-top: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .ppdb-note {
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+    @media (max-width: 680px) {
+      .ppdb-card { padding: 22px; }
+      .ppdb-grid { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body>
   <div class="topbar">
@@ -34,7 +104,7 @@
       <nav class="nav-menu" id="navMenu">
         <a href="#beranda" class="nav-link active">Beranda</a>
         <a href="#profil" class="nav-link">Profil</a>
-        <a href="#program" class="nav-link">Program &amp; Ekskul</a>
+        <a href="#program" class="nav-link">Program & Ekskul</a>
         <a href="#guru" class="nav-link">Guru</a>
         <a href="#pendaftaran" class="nav-link">Pendaftaran</a>
         <a href="#galeri" class="nav-link">Galeri</a>
@@ -110,7 +180,6 @@
           <p>Nama sekolah, sejarah berdiri, dan informasi umum dapat dituliskan pada bagian ini. Ceritakan perjalanan sekolah, nilai-nilai yang dijunjung, serta komitmen dalam memberikan pendidikan berkualitas.</p>
           <p>Silakan sesuaikan seluruh informasi contoh ini dengan data resmi sekolah.</p>
         </div>
-        <!-- Sumber foto: https://www.pexels.com/id-id/foto/orang-orang-masyarakat-rakyat-manusia-9654933/ -->
         <img class="content-photo" src="gambar/pexels-the-macduffie-school-108386779-9654933.jpg" alt="Siswa di lingkungan sekolah">
       </div></section>
       <section class="soft-section section-space"><div class="container vision-grid">
@@ -121,7 +190,7 @@
 
     <!-- PROGRAM -->
     <section class="page" id="program">
-      <div class="page-banner"><div class="container"><span class="eyebrow light">BELAJAR DAN BERKEMBANG</span><h1>Program &amp; Ekstrakurikuler</h1><p>Mendukung potensi peserta didik di dalam dan luar kelas.</p></div></div>
+      <div class="page-banner"><div class="container"><span class="eyebrow light">BELAJAR DAN BERKEMBANG</span><h1>Program & Ekstrakurikuler</h1><p>Mendukung potensi peserta didik di dalam dan luar kelas.</p></div></div>
       <section class="section-space"><div class="container"><div class="section-heading"><span class="eyebrow">PROGRAM UNGGULAN</span><h2>Pendidikan yang <em>Menyeluruh</em></h2><p>Sesuaikan daftar program berikut dengan program resmi sekolah.</p></div>
         <div class="feature-grid">
           <article class="program-card"><div class="program-number">01</div><h3>Program Akademik</h3><p>Pembelajaran terarah untuk memperkuat pemahaman dan prestasi akademik.</p></article>
@@ -132,7 +201,7 @@
       <section class="soft-section section-space"><div class="container"><div class="section-heading"><span class="eyebrow">KEGIATAN SISWA</span><h2>Ekstrakurikuler</h2></div>
         <div class="club-grid">
           <div class="club-item">⚽ <span><b>Olahraga</b><small>Futsal, basket, dan olahraga lainnya</small></span></div>
-          <div class="club-item">♫ <span><b>Seni &amp; Musik</b><small>Musik, seni rupa, dan kreativitas</small></span></div>
+          <div class="club-item">♫ <span><b>Seni & Musik</b><small>Musik, seni rupa, dan kreativitas</small></span></div>
           <div class="club-item">✧ <span><b>Pramuka</b><small>Kemandirian dan kerja sama</small></span></div>
           <div class="club-item">⌘ <span><b>Teknologi</b><small>Komputer dan keterampilan digital</small></span></div>
           <div class="club-item">▤ <span><b>Jurnalistik</b><small>Menulis dan publikasi</small></span></div>
@@ -143,7 +212,7 @@
 
     <!-- GURU -->
     <section class="page" id="guru">
-      <div class="page-banner"><div class="container"><span class="eyebrow light">KELUARGA SEKOLAH</span><h1>Guru &amp; Tenaga Pendidik</h1><p>Berkenalan dengan pendidik yang mendampingi perjalanan belajar siswa.</p></div></div>
+      <div class="page-banner"><div class="container"><span class="eyebrow light">KELUARGA SEKOLAH</span><h1>Guru & Tenaga Pendidik</h1><p>Berkenalan dengan pendidik yang mendampingi perjalanan belajar siswa.</p></div></div>
       <section class="section-space"><div class="container"><div class="section-heading"><span class="eyebrow">TENAGA PENDIDIK</span><h2>Guru <em>Kami</em></h2><p>Ganti foto dan nama contoh dengan profil guru yang sebenarnya.</p></div>
         <div class="teacher-grid">
           <article class="teacher-card"><img src="gambar/wildan.jpeg" alt="Foto kepala sekolah"><div><h3>Wildan</h3><span>Kepala Sekolah</span></div></article>
@@ -159,7 +228,7 @@
       <div class="page-banner"><div class="container"><span class="eyebrow light">PENERIMAAN PESERTA DIDIK BARU</span><h1>Informasi Pendaftaran</h1><p>Mulai langkah baru bersama keluarga besar sekolah kami.</p></div></div>
       <section class="section-space"><div class="container admission-layout">
         <div><span class="eyebrow">PPDB / SPMB</span><h2>Bergabung Bersama <em>Kami</em></h2><p class="lead">Informasi pendaftaran peserta didik baru.</p><p>Perbarui bagian ini dengan jadwal, jalur penerimaan, biaya (jika ada), dan ketentuan resmi dari sekolah.</p>
-          <a class="btn btn-primary" href="mailto:info@sekolah.sch.id">Hubungi Panitia →</a>
+          <a class="btn btn-primary" href="#formulir-ppdb">Isi Formulir Sekarang ↓</a>
         </div>
         <div class="steps">
           <div class="step"><b>01</b><span><strong>Persiapkan berkas</strong><small>Siapkan dokumen sesuai persyaratan sekolah.</small></span></div>
@@ -168,6 +237,87 @@
           <div class="step"><b>04</b><span><strong>Pengumuman</strong><small>Pantau informasi hasil seleksi dari sekolah.</small></span></div>
         </div>
       </div></section>
+
+      <!-- 2. FORMULIR PENDAFTARAN ONLINE (EMAILJS) -->
+      <section class="soft-section section-space" id="formulir-ppdb">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">PENDAFTARAN ONLINE</span>
+            <h2>Formulir <em>Peserta Didik Baru</em></h2>
+            <p>Isi data diri dengan benar. Bukti pendaftaran akan otomatis dikirim ke email yang didaftarkan.</p>
+          </div>
+
+          <div class="ppdb-card">
+            <form id="ppdb-form">
+              <div class="ppdb-grid">
+                <div class="ppdb-group">
+                  <label for="nama_siswa">Nama Lengkap Siswa *</label>
+                  <input type="text" id="nama_siswa" name="nama_siswa" placeholder="Sesuai ijazah / akta kelahiran" required>
+                </div>
+
+                <div class="ppdb-group">
+                  <label for="nisn">NISN *</label>
+                  <input type="text" id="nisn" name="nisn" placeholder="10 digit nomor NISN" required>
+                </div>
+
+                <div class="ppdb-group">
+                  <label for="ttl">Tempat, Tanggal Lahir *</label>
+                  <input type="text" id="ttl" name="ttl" placeholder="Contoh: Sidoarjo, 15 Mei 2011" required>
+                </div>
+
+                <div class="ppdb-group">
+                  <label for="jenis_kelamin">Jenis Kelamin *</label>
+                  <select id="jenis_kelamin" name="jenis_kelamin" required>
+                    <option value="">-- Pilih Jenis Kelamin --</option>
+                    <option value="Laki-laki">Laki-laki</option>
+                    <option value="Perempuan">Perempuan</option>
+                  </select>
+                </div>
+
+                <div class="ppdb-group">
+                  <label for="asal_sekolah">Asal Sekolah *</label>
+                  <input type="text" id="asal_sekolah" name="asal_sekolah" placeholder="Nama SMP / MTs asal" required>
+                </div>
+
+                <div class="ppdb-group">
+                  <label for="jurusan">Pilihan Jurusan / Program *</label>
+                  <select id="jurusan" name="jurusan" required>
+                    <option value="">-- Pilih Jurusan --</option>
+                    <option value="IPA / Saintek">IPA / Saintek</option>
+                    <option value="IPS / Soshum">IPS / Soshum</option>
+                    <option value="Bahasa">Bahasa</option>
+                  </select>
+                </div>
+
+                <div class="ppdb-group">
+                  <label for="nama_ortu">Nama Orang Tua / Wali *</label>
+                  <input type="text" id="nama_ortu" name="nama_ortu" placeholder="Nama lengkap ayah/ibu/wali" required>
+                </div>
+
+                <div class="ppdb-group">
+                  <label for="no_wa">Nomor WhatsApp Aktif *</label>
+                  <input type="tel" id="no_wa" name="no_wa" placeholder="08xxxxxxxxxx" required>
+                </div>
+
+                <div class="ppdb-group full">
+                  <label for="email">Alamat Email Aktif (Untuk Bukti Pendaftaran) *</label>
+                  <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                </div>
+
+                <div class="ppdb-group full">
+                  <label for="alamat">Alamat Lengkap *</label>
+                  <textarea id="alamat" name="alamat" rows="3" placeholder="Jalan, RT/RW, Desa/Kelurahan, Kecamatan, Kabupaten/Kota" required></textarea>
+                </div>
+              </div>
+
+              <div class="ppdb-submit-wrap">
+                <span class="ppdb-note">* Pastikan alamat email aktif untuk menerima bukti pendaftaran otomatis.</span>
+                <button type="submit" class="btn btn-primary" id="btn-submit">Kirim Pendaftaran →</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
     </section>
 
     <!-- GALERI -->
@@ -216,6 +366,7 @@
 
     function showPage() {
       const pageId = (window.location.hash || '#beranda').slice(1);
+      if (pageId === 'formulir-ppdb') return; // Tetap di halaman pendaftaran saat klik anchor form
       const target = document.getElementById(pageId);
       const validTarget = target && target.classList.contains('page') ? target : document.getElementById('beranda');
 
@@ -237,6 +388,32 @@
     const backTop = document.getElementById('backTop');
     window.addEventListener('scroll', () => backTop.classList.toggle('visible', window.scrollY > 350));
     backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // 3. INISIALISASI & PENGIRIMAN EMAILJS
+    emailjs.init({
+      publicKey: "MASUKKAN_PUBLIC_KEY_KAMU",
+    });
+
+    const ppdbForm = document.getElementById('ppdb-form');
+    const btnSubmit = document.getElementById('btn-submit');
+
+    ppdbForm.addEventListener('submit', function(event) {
+      event.preventDefault();
+      btnSubmit.disabled = true;
+      btnSubmit.textContent = "Mengirim pendaftaran...";
+
+      emailjs.sendForm("service_q0ckrvy", "template_eaybp0g", this)
+        .then(function() {
+          alert("Pendaftaran berhasil dikirim! Silakan periksa kotak masuk atau folder spam email kamu untuk bukti pendaftaran.");
+          ppdbForm.reset();
+        }, function(error) {
+          alert("Gagal mengirim pendaftaran. Pastikan koneksi internet stabil dan coba lagi.\nDetail: " + JSON.stringify(error));
+        })
+        .finally(function() {
+          btnSubmit.disabled = false;
+          btnSubmit.textContent = "Kirim Pendaftaran →";
+        });
+    });
   </script>
 </body>
 </html>
