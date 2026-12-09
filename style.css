@@ -476,10 +476,3 @@ p { color: var(--muted); font-size: 13px; }
     }
 }
 
-.teacher-profile:nth-child(even) {
-    flex-direction: row-reverse;
-}
-
-.teacher-profile:nth-child(even) .profile-info {
-    text-align: left;
-}
