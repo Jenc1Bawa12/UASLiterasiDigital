@@ -413,6 +413,63 @@
           btnSubmit.textContent = "Kirim Pendaftaran →";
         });
     });
+
+    
+    // INTERAKSI POPUP CONTACT GURU
+    const teacherCards = document.querySelectorAll('.teacher-card');
+    const teacherModal = document.getElementById('teacherModal');
+    
+    const closeTeacherModal = document.getElementById('closeTeacherModal');
+    
+    const modalTeacherName = document.getElementById('modalTeacherName');
+    const modalTeacherRole = document.getElementById('modalTeacherRole');
+    
+    const teacherWhatsApp = document.getElementById('teacherWhatsApp');
+    
+    // Ketika foto guru diklik
+    teacherCards.forEach(card => {
+    
+      card.addEventListener('click', function() {
+    
+        const nama = this.dataset.name;
+        const jabatan = this.dataset.role;
+        const nomor = this.dataset.wa;
+    
+        modalTeacherName.textContent = nama;
+        modalTeacherRole.textContent = jabatan;
+    
+        const pesan = encodeURIComponent(
+          `Halo Bapak/Ibu ${nama}, saya ingin bertanya mengenai informasi sekolah.`
+        );
+    
+        teacherWhatsApp.href =
+          `https://wa.me/${nomor}?text=${pesan}`;
+    
+        teacherModal.classList.add('active');
+    
+      });
+    
+    });
+    
+    // Menutup popup
+    closeTeacherModal.addEventListener('click', function() {
+      teacherModal.classList.remove('active');
+    });
+    
+    // Menutup popup ketika klik area luar
+    teacherModal.addEventListener('click', function(event) {
+      if (event.target === teacherModal) {
+        teacherModal.classList.remove('active');
+      }
+    });
+    
+    // Menutup popup dengan tombol ESC
+    document.addEventListener('keydown', function(event) {
+      if (event.key === 'Escape') {
+        teacherModal.classList.remove('active');
+      }
+    });
+
   </script>
 </body>
 </html>
