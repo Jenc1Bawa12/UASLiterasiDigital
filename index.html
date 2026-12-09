@@ -1,39 +1,241 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website UAS</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website resmi sekolah - profil, program, tenaga pendidik, pendaftaran, galeri, dan kontak.">
     
-    <link rel="stylesheet" href="style.css">
+  <title>Sekolah Unggulan | Website Resmi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 </head>
-
 <body>
-
-    <header>
-        <h1>testis tanos</h1>
-        <p>Belajar membuat website dengan HTML</p>
-    </header>
-
-    <div class="container">
-        <h2>hai</h2>
-
-        <p>
-            Ini adalah website sederhana
-            menggunakan HTML, CSS, dan JavaScript.
-        </p>
-
-        <button onclick="tampilkanPesan()">
-            Klik Saya
-        </button>
-
-        <p id="pesan"></p>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>✉ info@sekolah.sch.id</span>
+      <span>☎ (031) 0000-0000</span>
     </div>
+  </div>
 
-    <footer>
-        <p>&copy; 2026 Website Pertamaku</p>
-    </footer>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#beranda" aria-label="Beranda">
+        <div class="brand-mark">S</div>
+        <div class="brand-copy">
+          <strong>NAMA SEKOLAH</strong>
+          <small>Unggul • Berkarakter • Berprestasi</small>
+        </div>
+      </a>
 
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#beranda" class="nav-link active">Beranda</a>
+        <a href="#profil" class="nav-link">Profil</a>
+        <a href="#program" class="nav-link">Program &amp; Ekskul</a>
+        <a href="#guru" class="nav-link">Guru</a>
+        <a href="#pendaftaran" class="nav-link">Pendaftaran</a>
+        <a href="#galeri" class="nav-link">Galeri</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- BERANDA -->
+    <section class="page active" id="beranda">
+      <div class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <span class="eyebrow light">SELAMAT DATANG DI WEBSITE RESMI</span>
+          <h1>Membangun Generasi<br><em>Unggul dan Berkarakter</em></h1>
+          <p>Tempat tumbuh, belajar, berkarya, dan mempersiapkan masa depan yang lebih baik.</p>
+          <div class="hero-actions">
+            <a href="#profil" class="btn btn-gold">Jelajahi Sekolah <span>→</span></a>
+            <a href="#pendaftaran" class="btn btn-outline">Informasi Pendaftaran</a>
+          </div>
+        </div>
+        <div class="hero-note">Pendidikan adalah investasi terbaik untuk masa depan.</div>
+      </div>
+
+      <section class="welcome section-space">
+        <div class="container welcome-grid">
+          <div>
+            <span class="eyebrow">SAMBUTAN SEKOLAH</span>
+            <h2>Selamat Datang di<br><em>NAMA SEKOLAH</em></h2>
+            <p class="lead">Mewujudkan lingkungan pendidikan yang inspiratif, disiplin, dan berorientasi pada prestasi.</p>
+            <p>Kami berkomitmen mendampingi setiap peserta didik untuk mengembangkan potensi akademik maupun nonakademik. Melalui pembelajaran yang berkualitas dan lingkungan yang positif, kami mempersiapkan generasi yang siap menghadapi tantangan masa depan.</p>
+            <a href="#profil" class="text-link">Mengenal sekolah kami <span>→</span></a>
+          </div>
+          <div class="welcome-photo">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1000&q=85" alt="Gedung lingkungan pendidikan">
+            <div class="photo-caption"><strong>Belajar, Bertumbuh, Berprestasi</strong><span>Lingkungan pendidikan yang mendukung.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-band">
+        <div class="container stats-grid">
+          <div><strong>XXX</strong><span>Peserta Didik</span></div>
+          <div><strong>XX</strong><span>Tenaga Pendidik</span></div>
+          <div><strong>XX</strong><span>Program Unggulan</span></div>
+          <div><strong>XX+</strong><span>Tahun Pengalaman</span></div>
+        </div>
+      </section>
+
+      <section class="section-space">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">INFORMASI SEKOLAH</span>
+            <h2>Jelajahi <em>Informasi Kami</em></h2>
+            <p>Temukan berbagai informasi mengenai kegiatan dan lingkungan sekolah.</p>
+          </div>
+          <div class="feature-grid">
+            <a href="#program" class="feature-card"><span class="feature-icon">✦</span><h3>Program Pendidikan</h3><p>Program pembelajaran untuk mengembangkan kemampuan dan karakter peserta didik.</p><b>Selengkapnya →</b></a>
+            <a href="#guru" class="feature-card"><span class="feature-icon">♧</span><h3>Tenaga Pendidik</h3><p>Kenali tenaga pendidik dan kependidikan yang mendampingi proses belajar.</p><b>Selengkapnya →</b></a>
+            <a href="#pendaftaran" class="feature-card"><span class="feature-icon">▣</span><h3>Penerimaan Siswa Baru</h3><p>Dapatkan informasi mengenai proses dan persyaratan pendaftaran.</p><b>Selengkapnya →</b></a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- PROFIL -->
+    <section class="page" id="profil">
+      <div class="page-banner"><div class="container"><span class="eyebrow light">TENTANG KAMI</span><h1>Profil Sekolah</h1><p>Mengenal identitas, visi, dan misi sekolah.</p></div></div>
+      <section class="section-space"><div class="container content-grid">
+        <div><span class="eyebrow">IDENTITAS SEKOLAH</span><h2>Mendidik dengan <em>Dedikasi</em></h2>
+          <p class="lead">Menciptakan lingkungan pendidikan yang aman, nyaman, dan mendukung potensi setiap peserta didik.</p>
+          <p>Nama sekolah, sejarah berdiri, dan informasi umum dapat dituliskan pada bagian ini. Ceritakan perjalanan sekolah, nilai-nilai yang dijunjung, serta komitmen dalam memberikan pendidikan berkualitas.</p>
+          <p>Silakan sesuaikan seluruh informasi contoh ini dengan data resmi sekolah.</p>
+        </div>
+        <img class="content-photo" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=85" alt="Siswa di lingkungan sekolah">
+      </div></section>
+      <section class="soft-section section-space"><div class="container vision-grid">
+        <article class="info-panel"><span class="eyebrow">ARAH PENDIDIKAN</span><h2>Visi</h2><p>Menjadi lembaga pendidikan yang unggul dalam prestasi, berkarakter, berwawasan luas, dan peduli terhadap lingkungan.</p></article>
+        <article class="info-panel"><span class="eyebrow">LANGKAH KAMI</span><h2>Misi</h2><ul><li>Menyelenggarakan pembelajaran yang aktif dan berkualitas.</li><li>Mengembangkan potensi akademik dan nonakademik.</li><li>Menanamkan kedisiplinan dan tanggung jawab.</li><li>Membangun lingkungan sekolah yang positif dan inklusif.</li></ul></article>
+      </div></section>
+    </section>
+
+    <!-- PROGRAM -->
+    <section class="page" id="program">
+      <div class="page-banner"><div class="container"><span class="eyebrow light">BELAJAR DAN BERKEMBANG</span><h1>Program &amp; Ekstrakurikuler</h1><p>Mendukung potensi peserta didik di dalam dan luar kelas.</p></div></div>
+      <section class="section-space"><div class="container"><div class="section-heading"><span class="eyebrow">PROGRAM UNGGULAN</span><h2>Pendidikan yang <em>Menyeluruh</em></h2><p>Sesuaikan daftar program berikut dengan program resmi sekolah.</p></div>
+        <div class="feature-grid">
+          <article class="program-card"><div class="program-number">01</div><h3>Program Akademik</h3><p>Pembelajaran terarah untuk memperkuat pemahaman dan prestasi akademik.</p></article>
+          <article class="program-card"><div class="program-number">02</div><h3>Pengembangan Karakter</h3><p>Kegiatan pembiasaan positif untuk membangun disiplin dan tanggung jawab.</p></article>
+          <article class="program-card"><div class="program-number">03</div><h3>Program Keagamaan</h3><p>Kegiatan pembinaan keagamaan sesuai identitas dan kebijakan sekolah.</p></article>
+        </div>
+      </div></section>
+      <section class="soft-section section-space"><div class="container"><div class="section-heading"><span class="eyebrow">KEGIATAN SISWA</span><h2>Ekstrakurikuler</h2></div>
+        <div class="club-grid">
+          <div class="club-item">⚽ <span><b>Olahraga</b><small>Futsal, basket, dan olahraga lainnya</small></span></div>
+          <div class="club-item">♫ <span><b>Seni &amp; Musik</b><small>Musik, seni rupa, dan kreativitas</small></span></div>
+          <div class="club-item">✧ <span><b>Pramuka</b><small>Kemandirian dan kerja sama</small></span></div>
+          <div class="club-item">⌘ <span><b>Teknologi</b><small>Komputer dan keterampilan digital</small></span></div>
+          <div class="club-item">▤ <span><b>Jurnalistik</b><small>Menulis dan publikasi</small></span></div>
+          <div class="club-item">♧ <span><b>Organisasi Siswa</b><small>Kepemimpinan dan komunikasi</small></span></div>
+        </div>
+      </div></section>
+    </section>
+
+    <!-- GURU -->
+    <section class="page" id="guru">
+      <div class="page-banner"><div class="container"><span class="eyebrow light">KELUARGA SEKOLAH</span><h1>Guru &amp; Tenaga Pendidik</h1><p>Berkenalan dengan pendidik yang mendampingi perjalanan belajar siswa.</p></div></div>
+      <section class="section-space"><div class="container"><div class="section-heading"><span class="eyebrow">TENAGA PENDIDIK</span><h2>Guru <em>Kami</em></h2><p>Ganti foto dan nama contoh dengan profil guru yang sebenarnya.</p></div>
+        <div class="teacher-grid">
+          <article class="teacher-card"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="Foto kepala sekolah"><div><h3>Wildan</h3><span>Kepala Sekolah</span></div></article>
+          <article class="teacher-card"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80" alt="Foto guru"><div><h3>Yosdi</h3><span>Guru Matematika</span></div></article>
+          <article class="teacher-card"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="Foto guru"><div><h3>Raffi</h3><span>Guru Bahasa Indonesia</span></div></article>
+          <article class="teacher-card"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=600&q=80" alt="Foto guru"><div><h3>Kamil</h3><span>Guru IPA</span></div></article>
+        </div>
+      </div></section>
+    </section>
+
+    <!-- PENDAFTARAN -->
+    <section class="page" id="pendaftaran">
+      <div class="page-banner"><div class="container"><span class="eyebrow light">PENERIMAAN PESERTA DIDIK BARU</span><h1>Informasi Pendaftaran</h1><p>Mulai langkah baru bersama keluarga besar sekolah kami.</p></div></div>
+      <section class="section-space"><div class="container admission-layout">
+        <div><span class="eyebrow">PPDB / SPMB</span><h2>Bergabung Bersama <em>Kami</em></h2><p class="lead">Informasi pendaftaran peserta didik baru.</p><p>Perbarui bagian ini dengan jadwal, jalur penerimaan, biaya (jika ada), dan ketentuan resmi dari sekolah.</p>
+          <a class="btn btn-primary" href="mailto:info@sekolah.sch.id">Hubungi Panitia →</a>
+        </div>
+        <div class="steps">
+          <div class="step"><b>01</b><span><strong>Persiapkan berkas</strong><small>Siapkan dokumen sesuai persyaratan sekolah.</small></span></div>
+          <div class="step"><b>02</b><span><strong>Isi formulir</strong><small>Lengkapi formulir pendaftaran calon peserta didik.</small></span></div>
+          <div class="step"><b>03</b><span><strong>Ikuti proses seleksi</strong><small>Ikuti tahapan seleksi sesuai jadwal resmi.</small></span></div>
+          <div class="step"><b>04</b><span><strong>Pengumuman</strong><small>Pantau informasi hasil seleksi dari sekolah.</small></span></div>
+        </div>
+      </div></section>
+    </section>
+
+    <!-- GALERI -->
+    <section class="page" id="galeri">
+      <div class="page-banner"><div class="container"><span class="eyebrow light">CERITA DAN KEGIATAN</span><h1>Galeri Sekolah</h1><p>Dokumentasi kegiatan dan momen di lingkungan sekolah.</p></div></div>
+      <section class="section-space"><div class="container"><div class="section-heading"><span class="eyebrow">DOKUMENTASI</span><h2>Momen <em>Kebersamaan</em></h2><p>Foto berikut merupakan gambar contoh yang dapat diganti dengan dokumentasi sekolah.</p></div>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=85" alt="Kegiatan belajar bersama">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85" alt="Suasana kelas">
+          <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=900&q=85" alt="Kegiatan siswa">
+          <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=85" alt="Guru dan siswa">
+          <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=900&q=85" alt="Belajar di sekolah">
+          <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=900&q=85" alt="Acara bersama">
+        </div>
+      </div></section>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="page" id="kontak">
+      <div class="page-banner"><div class="container"><span class="eyebrow light">HUBUNGI KAMI</span><h1>Kontak Sekolah</h1><p>Kami siap membantu menjawab pertanyaan Anda.</p></div></div>
+      <section class="section-space"><div class="container contact-grid">
+        <div><span class="eyebrow">INFORMASI KONTAK</span><h2>Mari <em>Terhubung</em></h2><p class="lead">Silakan hubungi kami melalui informasi berikut.</p>
+          <div class="contact-item"><b>⌖</b><span><strong>Alamat</strong><small>Alamat lengkap sekolah, Kabupaten/Kota, Indonesia</small></span></div>
+          <div class="contact-item"><b>☎</b><span><strong>Telepon</strong><small>(031) 0000-0000</small></span></div>
+          <div class="contact-item"><b>✉</b><span><strong>Email</strong><small>info@sekolah.sch.id</small></span></div>
+          <div class="contact-item"><b>◷</b><span><strong>Jam Layanan</strong><small>Senin–Jumat, 07.00–15.00 WIB</small></span></div>
+        </div>
+        <div class="map-placeholder"><span>⌖</span><strong>Lokasi Sekolah</strong><small>Tambahkan embed Google Maps sekolah di bagian ini.</small></div>
+      </div></section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>NAMA SEKOLAH</strong><p>Membangun generasi unggul dan berkarakter.</p></div>
+      <span>© <span id="year"></span> Nama Sekolah. Seluruh hak cipta dilindungi.</span>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Kembali ke atas">↑</button>
+  <script>
+    const pages = document.querySelectorAll('.page');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const navMenu = document.getElementById('navMenu');
+    const menuToggle = document.getElementById('menuToggle');
+
+    function showPage() {
+      const pageId = (window.location.hash || '#beranda').slice(1);
+      const target = document.getElementById(pageId);
+      const validTarget = target && target.classList.contains('page') ? target : document.getElementById('beranda');
+
+      pages.forEach(page => page.classList.toggle('active', page === validTarget));
+      navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + validTarget.id));
+      navMenu.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    window.addEventListener('hashchange', showPage);
+    window.addEventListener('DOMContentLoaded', showPage);
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navMenu.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const backTop = document.getElementById('backTop');
+    window.addEventListener('scroll', () => backTop.classList.toggle('visible', window.scrollY > 350));
+    backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
 </body>
 </html>
