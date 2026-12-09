@@ -329,7 +329,7 @@
       btnSubmit.disabled = true;
       btnSubmit.textContent = "Mengirim pendaftaran...";
 
-      emailjs.sendForm("service_q0ckrvy", "template_eaybp0g", this)
+      emailjs.sendForm("template_eaybp0g", "template_eaybp0g", this)
         .then(function() {
           alert("Pendaftaran berhasil dikirim! Silakan periksa kotak masuk atau folder spam email kamu untuk bukti pendaftaran.");
           ppdbForm.reset();
