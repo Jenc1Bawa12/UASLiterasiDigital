@@ -11,75 +11,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
-  <!-- 1. SDK EmailJS -->
   <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-
-  <!-- Gaya khusus untuk Formulir PPDB -->
-  <style>
-    .ppdb-card {
-      background: #ffffff;
-      border-radius: 16px;
-      padding: 32px;
-      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
-      max-width: 820px;
-      margin: 0 auto;
-    }
-    .ppdb-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
-    }
-    .ppdb-group {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .ppdb-group.full {
-      grid-column: 1 / -1;
-    }
-    .ppdb-group label {
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: #1e293b;
-    }
-    .ppdb-group input,
-    .ppdb-group select,
-    .ppdb-group textarea {
-      width: 100%;
-      padding: 11px 14px;
-      border: 1px solid #cbd5e1;
-      border-radius: 8px;
-      font-family: 'DM Sans', sans-serif;
-      font-size: 0.95rem;
-      color: #0f172a;
-      background: #f8fafc;
-      transition: border-color 0.2s, background 0.2s;
-      box-sizing: border-box;
-    }
-    .ppdb-group input:focus,
-    .ppdb-group select:focus,
-    .ppdb-group textarea:focus {
-      outline: none;
-      border-color: #c59b27;
-      background: #ffffff;
-    }
-    .ppdb-submit-wrap {
-      margin-top: 22px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-    .ppdb-note {
-      font-size: 0.85rem;
-      color: #64748b;
-    }
-    @media (max-width: 680px) {
-      .ppdb-card { padding: 22px; }
-      .ppdb-grid { grid-template-columns: 1fr; }
-    }
-  </style>
+  
 </head>
 <body>
   <div class="topbar">
@@ -114,7 +47,6 @@
   </header>
 
   <main>
-    <!-- BERANDA -->
     <section class="page active" id="beranda">
       <div class="hero">
         <div class="hero-overlay"></div>
@@ -171,7 +103,6 @@
       </section>
     </section>
 
-    <!-- PROFIL -->
     <section class="page" id="profil">
       <div class="page-banner"><div class="container"><span class="eyebrow light">TENTANG KAMI</span><h1>Profil Sekolah</h1><p>Mengenal identitas, visi, dan misi sekolah.</p></div></div>
       <section class="section-space"><div class="container content-grid">
@@ -188,7 +119,6 @@
       </div></section>
     </section>
 
-    <!-- PROGRAM -->
     <section class="page" id="program">
       <div class="page-banner"><div class="container"><span class="eyebrow light">BELAJAR DAN BERKEMBANG</span><h1>Program & Ekstrakurikuler</h1><p>Mendukung potensi peserta didik di dalam dan luar kelas.</p></div></div>
       <section class="section-space"><div class="container"><div class="section-heading"><span class="eyebrow">PROGRAM UNGGULAN</span><h2>Pendidikan yang <em>Menyeluruh</em></h2><p>Sesuaikan daftar program berikut dengan program resmi sekolah.</p></div>
@@ -210,7 +140,6 @@
       </div></section>
     </section>
 
-    <!-- GURU -->
     <section class="page" id="guru">
       <div class="page-banner"><div class="container"><span class="eyebrow light">KELUARGA SEKOLAH</span><h1>Guru & Tenaga Pendidik</h1><p>Berkenalan dengan pendidik yang mendampingi perjalanan belajar siswa.</p></div></div>
       <section class="section-space"><div class="container"><div class="section-heading"><span class="eyebrow">TENAGA PENDIDIK</span><h2>Guru <em>Kami</em></h2><p>Ganti foto dan nama contoh dengan profil guru yang sebenarnya.</p></div>
@@ -223,7 +152,6 @@
       </div></section>
     </section>
 
-    <!-- PENDAFTARAN -->
     <section class="page" id="pendaftaran">
       <div class="page-banner"><div class="container"><span class="eyebrow light">PENERIMAAN PESERTA DIDIK BARU</span><h1>Informasi Pendaftaran</h1><p>Mulai langkah baru bersama keluarga besar sekolah kami.</p></div></div>
       <section class="section-space"><div class="container admission-layout">
@@ -238,7 +166,6 @@
         </div>
       </div></section>
 
-      <!-- 2. FORMULIR PENDAFTARAN ONLINE (EMAILJS) -->
       <section class="soft-section section-space" id="formulir-ppdb">
         <div class="container">
           <div class="section-heading">
@@ -391,7 +318,7 @@
 
     // 3. INISIALISASI & PENGIRIMAN EMAILJS
     emailjs.init({
-      publicKey: "MASUKKAN_PUBLIC_KEY_KAMU",
+      publicKey: "4ZWRDo66eehZlnqDS",
     });
 
     const ppdbForm = document.getElementById('ppdb-form');
