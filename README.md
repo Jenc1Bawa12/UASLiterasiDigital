@@ -3,4 +3,3 @@ Hai, Ini tugas yang dikerjakan berkelompok oleh:
 -Yosdi
 -Raffi
 -Kamil
-Salam olahraga
