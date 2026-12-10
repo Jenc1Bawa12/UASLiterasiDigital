@@ -475,4 +475,25 @@ p { color: var(--muted); font-size: 13px; }
         align-items: flex-start;
     }
 }
+/* TAMPILAN HP */
+@media (max-width: 600px) {
+  .teacher-profile,
+  .teacher-profile:nth-child(even) {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
 
+/* FIX GOOGLE MAPS RESPONSIVE */
+.map-placeholder {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.map-placeholder iframe {
+  width: 100% !important;
+  max-width: 100%;
+  display: block;
+}
