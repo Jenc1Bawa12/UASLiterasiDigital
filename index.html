@@ -420,7 +420,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div><strong>SMA Tadika Mesra</strong><p>Membangun generasi unggul dan berkarakter.</p></div>
-      </span> Dibuat untuk tugas mata kuliah Literasi Digital.</span>
+      <span>Dibuat untuk tugas mata kuliah Literasi Digital.</span>
     </div>
   </footer>
 
@@ -451,7 +451,7 @@
       menuToggle.setAttribute('aria-expanded', String(isOpen));
     });
 
-    document.getElementById('year').textContent = new Date().getFullYear();
+    //document.getElementById('year').textContent = new Date().getFullYear();
     const backTop = document.getElementById('backTop');
     window.addEventListener('scroll', () => backTop.classList.toggle('visible', window.scrollY > 350));
     backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
